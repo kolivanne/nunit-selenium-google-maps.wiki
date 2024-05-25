@@ -2,3 +2,6 @@
 
 ## Architecture Overview
 ## Code Documentation
+The documentation used Doxygen
+> {projectPath}/CodeDocumentation/index.html
+## Customization
